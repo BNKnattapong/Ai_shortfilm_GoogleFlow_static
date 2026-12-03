@@ -1,0 +1,12 @@
+fonts/
+**/images/
+**/overlays/
+**/overlays_nosub/
+build/
+*.mp4
+*.mp3
+*.wav
+*.m4a
+.env
+__pycache__/
+.DS_Store
