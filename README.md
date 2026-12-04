@@ -5,6 +5,7 @@
 
 | ตอน | สถานะ | ไฟล์ |
 |---|---|---|
+| 2. หนานทิพย์ช้าง · "กระสุนนัดเดียวในวัด" (ลำปาง, 32 ช็อต, 2:00) | เสร็จ (ไม่มีซับ) · ภาพ Flow 0 เครดิต · ใช้เสียง/เพลงชุดเดิม | [`examples/thipchang/`](examples/thipchang/) · [บันทึกการผลิต](examples/thipchang/notes.md) |
 | 1. เจดีย์เชียงยัน · "เจดีย์ที่แม่ครัวสร้าง" (ลำพูน, 31 ช็อต, 2:05) | ดราฟต์เสร็จ (มีซับ/ไม่มีซับ) · รอเพลง Lyria เพื่อมิกซ์สุดท้าย | [`examples/chiang-yan/`](examples/chiang-yan/) · [บันทึกการผลิต](examples/chiang-yan/notes.md) |
 
 ซีรีส์ "ทำหนังสั้นตำนาน AI" — รีโปที่เกี่ยวข้อง:
@@ -91,6 +92,7 @@ python3 render.py $E 1870 2805 /tmp/c3.mp4 & python3 render.py $E 2805 3740 /tmp
   ```bash
   python3 scripts/mix.py vo.mp3 music.mp3 Final.mp4   # เพลง duck ใต้เสียงพูด → −14 LUFS
   python3 scripts/mix.py vo.mp3 - Draft.mp4           # ดราฟต์เสียงพูดอย่างเดียว ระหว่างรอเพลง
+  MUSIC_GAIN=0.8 python3 scripts/mix.py vo.mp3 music.mp3 Final.mp4   # เพลงเบาลง 20%
   ```
 
 ## บทเรียนจากตอนเจดีย์เชียงยัน

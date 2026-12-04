@@ -4,6 +4,7 @@ Run from the build folder (it needs durs_vo.json and video.mp4 there):
     python3 scripts/mix.py vo.mp3 music.mp3 out.mp4
     python3 scripts/mix.py vo.mp3 - out.mp4      # voice only (draft before the music arrives)
     python3 scripts/mix.py - music.mp3 out.mp4   # music only (guide cut)
+    MUSIC_GAIN=0.8 python3 scripts/mix.py vo.mp3 music.mp3 out.mp4   # music 20% quieter
 
 - vo.mp3: the continuous ElevenLabs narration, laid in whole starting at 0.3 s. Shot lengths in durs_vo.json were cut
   from its line timings (scripts/align_vo.py), so no per-line splitting is needed.
@@ -15,6 +16,7 @@ SR = 44100
 vo = sys.argv[1] if len(sys.argv) > 1 else "-"
 music = sys.argv[2] if len(sys.argv) > 2 else "-"
 out = sys.argv[3] if len(sys.argv) > 3 else "final.mp4"
+MUSIC_GAIN = float(os.environ.get("MUSIC_GAIN", "1"))  # e.g. 0.8 = music 20% quieter
 TOT = float(sum(json.load(open("durs_vo.json"))))
 fade = TOT - 3.0
 
@@ -24,7 +26,7 @@ if music == "-":
     fc.append("[0:a]anull[mus]")
 else:
     ins += ["-i", music]
-    fc.append(f"[0:a]aresample={SR},apad,atrim=0:{TOT:.2f},afade=t=in:d=1.5,afade=t=out:st={fade:.2f}:d=3,volume=0.8[mus]")
+    fc.append(f"[0:a]aresample={SR},apad,atrim=0:{TOT:.2f},afade=t=in:d=1.5,afade=t=out:st={fade:.2f}:d=3,volume={0.8 * MUSIC_GAIN:.3f}[mus]")
 idx = 1
 if os.path.exists("sfx.wav"):
     ins += ["-i", "sfx.wav"]; fc.append(f"[{idx}:a]volume=0.9[fx]"); idx += 1; mixin.append("[fx]")

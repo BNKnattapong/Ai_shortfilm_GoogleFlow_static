@@ -1,0 +1,45 @@
+# Prompts — หนานทิพย์ช้าง · กระสุนนัดเดียวในวัด (32 ช็อต)
+
+Google Flow · Nano Banana 2.1 · รูปภาพ · 9:16 · x1 · ระดับการคิด ต่ำ (0 เครดิต) · สไตล์ใน `style.txt` (ไม่มีคำบรรยายตัวละคร)
+สร้างพรอมต์พร้อมวาง: `python3 scripts/build_flow_prompts.py examples/thipchang`
+
+ตัวละคร (ใส่ซ้ำทุกช็อตที่มี — ห้ามใส่ใน style.txt):
+- **หนานทิพย์ช้าง** — lean weathered northern Thai elephant hunter in his late fifties, grey-streaked hair in a topknot, red cloth headband, thin moustache and small goatee, sage-green sleeveless vest, dark indigo knee-length trousers, long old flintlock musket
+- **ท้าวมหายศ** — heavy-set army commander from Lamphun, slate-blue tunic with an ochre armour plate, pointed ochre helmet with a spike, thick moustache
+- **เจ้าอาวาสวัดชมพู** — elderly Buddhist abbot in an ochre robe, face not detailed
+
+## Shots
+| # | prompt |
+|---|---|
+| 01 | SHOT 01: Extreme close-up of an old bronze railing post, warm brass-ochre metal with worn vertical grooves, two small round dark holes one above the other in the post, soft late-afternoon light, background blurred golden chedi base. |
+| 02 | SHOT 02: Dark indigo night, a single small lead musket ball flying left to right leaving thin terracotta speed lines, a cream starburst muzzle flash behind it, bold graphic composition, mostly empty dark space. |
+| 03 | SHOT 03: Wide establishing view of Wat Phra That Lampang Luang at dusk: a tall golden bell-shaped chedi on the right, a Lanna viharn with layered red-brown roofs on the left, brick wall and gate in front, misty blue-green mountains and two stylised curling clouds behind, tiny temple bells. |
+| 04 | SHOT 04: Old hand-painted map of northern Thailand on cream paper, small walled cities as ochre dots connected by red jagged lines of conflict, tiny crossed spears and flags between cities, mountains drawn as little sage triangles, a river in slate blue. No writing on the map. |
+| 05 | SHOT 05: Four Lanna noblemen in cream court robes and tall cream hats arguing in front of an empty carved wooden throne on a raised platform inside a dim hall, two pointing at each other, one pulling a red seal cushion, warm ochre lamp light. |
+| 06 | SHOT 06: An army marching through the brick gate of the temple, soldiers in slate-blue tunics with grey helmets and spears, a red banner, led by Thao Maha Yot, a heavy-set commander in a slate-blue tunic with an ochre armour plate and a pointed ochre helmet with a spike, thick moustache, riding a dark horse; golden chedi visible behind the wall. |
+| 07 | SHOT 07: A soldier in a slate-blue tunic and grey helmet raising a sword over frightened villagers in cream and brown clothes, a villager offering a small basket of rice, a family running towards the forest in the background, a stilt wooden house with an ochre roof, tense dusk sky. |
+| 08 | SHOT 08: Modern day in the same mural style: a young Thai man in a sage-green T-shirt seen from behind holding up a smartphone, the screen shows an angry face emoji, standing in a parking lot next to a blue sign showing only a simple white car icon, light cream sky, playful mood. |
+| 09 | SHOT 09: A row of silent villagers in cream and brown clothes standing with heads bowed in the dark, hands clasped, deep indigo night, a pale moon, distant temple wall, heavy quiet mood. |
+| 10 | SHOT 10: An elderly Buddhist abbot in an ochre robe, face not detailed, walking along a dirt path towards a small wooden stilt hut at the edge of a forest, morning light, rice fields and misty mountains, a clay water jar by the hut. |
+| 11 | SHOT 11: Medium close-up portrait of Nan Thip Chang, a lean weathered northern Thai elephant hunter in his late fifties, grey-streaked hair in a topknot, red cloth headband, thin moustache and small goatee, sage-green sleeveless vest, holding a long old flintlock musket upright beside him, narrowed knowing eyes, forest of round trees behind. |
+| 12 | SHOT 12: Two-shot inside the hunter's hut: the elderly abbot in an ochre robe, face not detailed, sitting on a mat on the left, and Nan Thip Chang (lean hunter, late fifties, grey-streaked topknot, red headband, small goatee, sage-green vest) sitting on the right with his musket across his knees, raising one finger as if stating a condition, warm lamp light. |
+| 13 | SHOT 13: Low-angle close-up of Nan Thip Chang (lean weathered hunter, grey-streaked topknot, red headband, thin moustache, small goatee, sage-green vest) pointing forward with determination, sun rays radiating behind him in sage and ochre stripes, heroic folk-art composition. |
+| 14 | SHOT 14: A gathering of about three hundred village men in rows on a hillside clearing, many wearing red headbands, carrying spears, knives and a few long muskets, Nan Thip Chang standing in front on a rock, misty mountains, morning. |
+| 15 | SHOT 15: Night, a high brick temple wall with stepped crenellations filling the frame, the golden chedi rising behind it, tiny figures of men with red headbands crouched in the grass at the bottom looking up, scale contrast, pale moon. |
+| 16 | SHOT 16: Night view of the temple's main brick gate with heavy wooden doors closed and two soldiers in grey helmets guarding it with spears, torches on the wall, the scene feels unreachable. |
+| 17 | SHOT 17: Night, a low arched stone drain opening at the base of the back temple wall with dark water trickling out, Nan Thip Chang (lean hunter, red headband, sage-green vest) crawling into the drain on his elbows, pushing his long musket ahead of him, reflections in the water. |
+| 18 | SHOT 18: Close-up of a long old flintlock musket held in two weathered hands in darkness, a thin line of moonlight along the barrel, the hunter's red headband just visible at the top edge. |
+| 19 | SHOT 19: Inside the temple compound at night on the raised veranda of the viharn: Thao Maha Yot, heavy-set commander in a slate-blue tunic with an ochre armour plate and pointed ochre helmet, sitting cross-legged playing Thai chess (makruk) on a low wooden board with an officer, oil lamps glowing, the golden chedi behind. |
+| 20 | SHOT 20: Nan Thip Chang (lean hunter, grey-streaked topknot, red headband, small goatee, sage-green vest) shouting with one hand cupped at his mouth from the dark shadow of a wall, musket in his other hand, dramatic night lighting. |
+| 21 | SHOT 21: Close-up of Thao Maha Yot (heavy-set commander, pointed ochre helmet with a spike, thick moustache, slate-blue tunic) looking up from the chess board with surprise, lamp light on his face, viharn roof eaves above. |
+| 22 | SHOT 22: A huge cream and orange starburst muzzle flash filling the frame against black, graphic folk-art shapes of smoke curls, no people visible. |
+| 23 | SHOT 23: Night close view of the bronze railing around the golden chedi, a thin terracotta streak showing the path of a musket ball ending in a small round hole in one bronze post, a second small hole below it, chedi glowing behind. No people. |
+| 24 | SHOT 24: Chaos at dusk: soldiers in slate-blue tunics and grey helmets fleeing out through the temple gate with arms raised, dropped spears and a fallen red banner, small cream gunfire flashes along the wall top, dust clouds. |
+| 25 | SHOT 25: Nan Thip Chang (lean hunter, grey-streaked topknot, small goatee) now dressed as a Lanna lord in a sage-green silk jacket with ochre trim and a small gold crown-like headdress over his red headband, standing calmly in front of a large cream halo, ochre background, dignified. |
+| 26 | SHOT 26: A decorative Lanna-style family tree drawn as a golden bodhi tree on cream paper: one round medallion at the trunk and seven round ochre medallions on the branches, small elephants and flowers between them, no writing. |
+| 27 | SHOT 27: A weathered cream information signboard on wooden posts in front of the chedi railing, its text area shown only as abstract grey lines with one line highlighted in ochre, visitors' shadows on the ground, modern day. |
+| 28 | SHOT 28: The same hand-painted map of northern Thailand on cream paper with walled cities as ochre dots, one city near the centre circled boldly in red brush, a question-mark-like curl of red brush beside it but no letters, contemplative mood. |
+| 29 | SHOT 29: A procession of Lanna officials in cream robes carrying two ceremonial trees made of gold and silver flowers on trays (dok mai ngoen dok mai thong), walking towards distant mountains in the west, slate-blue sky. |
+| 30 | SHOT 30: Modern day: a tourist in a sage-green shirt bending down to photograph the bronze railing post with a smartphone, the golden chedi rising behind, soft afternoon light, calm. |
+| 31 | SHOT 31: Extreme close-up of the bronze railing post with two small round dark holes, worn brass-ochre metal, a soft question in the mood, dusk light fading. |
+| 32 | SHOT 32: Night poster composition: the golden bell-shaped chedi of Wat Phra That Lampang Luang centred under a pale moon and curling clouds, bronze railing in the foreground, deep indigo sky, the lower third left as calm dark space for a title. |

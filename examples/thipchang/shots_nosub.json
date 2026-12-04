@@ -1,0 +1,332 @@
+{
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "end_frame": 3604,
+ "dissolve_frames": 8,
+ "images_dir": "images",
+ "overlays_dir": "overlays_nosub",
+ "end_title": {
+  "title": "หนานทิพย์ช้าง",
+  "subtitle": "กระสุนนัดเดียวในวัด · ลำปาง",
+  "shot": 32
+ },
+ "shots": [
+  {
+   "shot": 1,
+   "start_frame": 0,
+   "start": "0:00.00",
+   "seconds": 5.45,
+   "cut_in": "cut",
+   "scene": "ECU รูสองรูบนเสารั้ว",
+   "subtitle": []
+  },
+  {
+   "shot": 2,
+   "start_frame": 164,
+   "start": "0:05.47",
+   "seconds": 3.01,
+   "cut_in": "cut",
+   "scene": "กระสุน + แฟลช",
+   "subtitle": []
+  },
+  {
+   "shot": 3,
+   "start_frame": 254,
+   "start": "0:08.47",
+   "seconds": 4.54,
+   "cut_in": "dissolve",
+   "scene": "WS วิหาร + พระธาตุ",
+   "subtitle": [],
+   "card": {
+    "title": "วัดพระธาตุลำปางหลวง",
+    "subtitle": "อ.เกาะคา จ.ลำปาง"
+   }
+  },
+  {
+   "shot": 4,
+   "start_frame": 390,
+   "start": "0:13.00",
+   "seconds": 6.26,
+   "cut_in": "cut",
+   "scene": "แผนที่ล้านนา เส้นแดงรบกัน",
+   "subtitle": [],
+   "card": {
+    "title": "พ.ศ. ๒๒๗๕",
+    "subtitle": ""
+   }
+  },
+  {
+   "shot": 5,
+   "start_frame": 578,
+   "start": "0:19.27",
+   "seconds": 4.72,
+   "cut_in": "cut",
+   "scene": "ขุนนางสี่คนแย่งตราเมือง",
+   "subtitle": []
+  },
+  {
+   "shot": 6,
+   "start_frame": 720,
+   "start": "0:24.00",
+   "seconds": 4.39,
+   "cut_in": "cut",
+   "scene": "ทัพเดินเข้าประตูวัด",
+   "subtitle": [],
+   "card": {
+    "title": "ท้าวมหายศ",
+    "subtitle": "แม่ทัพจากเมืองลำพูน"
+   }
+  },
+  {
+   "shot": 7,
+   "start_frame": 852,
+   "start": "0:28.40",
+   "seconds": 3.05,
+   "cut_in": "cut",
+   "scene": "ทหารชี้ดาบ ชาวบ้านยกมือ",
+   "subtitle": []
+  },
+  {
+   "shot": 8,
+   "start_frame": 944,
+   "start": "0:31.47",
+   "seconds": 4.22,
+   "cut_in": "cut",
+   "scene": "ปัจจุบัน: มือถือ \"แพงไป!\"",
+   "subtitle": []
+  },
+  {
+   "shot": 9,
+   "start_frame": 1071,
+   "start": "0:35.70",
+   "seconds": 2.73,
+   "cut_in": "cut",
+   "scene": "ชาวบ้านยืนเงียบ",
+   "subtitle": []
+  },
+  {
+   "shot": 10,
+   "start_frame": 1153,
+   "start": "0:38.43",
+   "seconds": 4.0,
+   "cut_in": "dissolve",
+   "scene": "พระเดินไปกระท่อม",
+   "subtitle": [],
+   "card": {
+    "title": "บ้านปงยางคก",
+    "subtitle": "อ.ห้างฉัตร จ.ลำปาง"
+   }
+  },
+  {
+   "shot": 11,
+   "start_frame": 1273,
+   "start": "0:42.43",
+   "seconds": 3.99,
+   "cut_in": "cut",
+   "scene": "MCU พราน + ปืนยาว",
+   "subtitle": [],
+   "card": {
+    "title": "หนานทิพย์ช้าง",
+    "subtitle": "พรานล่าช้าง"
+   }
+  },
+  {
+   "shot": 12,
+   "start_frame": 1393,
+   "start": "0:46.43",
+   "seconds": 3.21,
+   "cut_in": "cut",
+   "scene": "2-shot พระกับพราน",
+   "subtitle": []
+  },
+  {
+   "shot": 13,
+   "start_frame": 1489,
+   "start": "0:49.63",
+   "seconds": 2.52,
+   "cut_in": "cut",
+   "scene": "CU พรานชี้",
+   "subtitle": []
+  },
+  {
+   "shot": 14,
+   "start_frame": 1565,
+   "start": "0:52.17",
+   "seconds": 2.12,
+   "cut_in": "cut",
+   "scene": "คน ๓ แถว",
+   "subtitle": [],
+   "card": {
+    "title": "๓๐๐ คน",
+    "subtitle": ""
+   }
+  },
+  {
+   "shot": 15,
+   "start_frame": 1629,
+   "start": "0:54.30",
+   "seconds": 3.9,
+   "cut_in": "cut",
+   "scene": "กำแพงวัดใหญ่ คนตัวเล็ก",
+   "subtitle": []
+  },
+  {
+   "shot": 16,
+   "start_frame": 1746,
+   "start": "0:58.20",
+   "seconds": 2.72,
+   "cut_in": "cut",
+   "scene": "ประตู + กากบาทแดง",
+   "subtitle": []
+  },
+  {
+   "shot": 17,
+   "start_frame": 1828,
+   "start": "1:00.93",
+   "seconds": 2.32,
+   "cut_in": "cut",
+   "scene": "คลานในท่อน้ำ",
+   "subtitle": []
+  },
+  {
+   "shot": 18,
+   "start_frame": 1898,
+   "start": "1:03.27",
+   "seconds": 1.79,
+   "cut_in": "cut",
+   "scene": "ปืนในความมืด",
+   "subtitle": []
+  },
+  {
+   "shot": 19,
+   "start_frame": 1952,
+   "start": "1:05.07",
+   "seconds": 3.84,
+   "cut_in": "dissolve",
+   "scene": "ชานวิหาร กระดานหมากรุก",
+   "subtitle": []
+  },
+  {
+   "shot": 20,
+   "start_frame": 2067,
+   "start": "1:08.90",
+   "seconds": 3.12,
+   "cut_in": "cut",
+   "scene": "พรานตะโกน",
+   "subtitle": []
+  },
+  {
+   "shot": 21,
+   "start_frame": 2161,
+   "start": "1:12.03",
+   "seconds": 2.31,
+   "cut_in": "cut",
+   "scene": "CU ท้าวมหายศหันมา",
+   "subtitle": []
+  },
+  {
+   "shot": 22,
+   "start_frame": 2230,
+   "start": "1:14.33",
+   "seconds": 0.79,
+   "cut_in": "cut",
+   "scene": "แฟลช \"ปัง!\"",
+   "subtitle": []
+  },
+  {
+   "shot": 23,
+   "start_frame": 2254,
+   "start": "1:15.13",
+   "seconds": 4.22,
+   "cut_in": "cut",
+   "scene": "เส้นกระสุน → เสารั้ว",
+   "subtitle": []
+  },
+  {
+   "shot": 24,
+   "start_frame": 2381,
+   "start": "1:19.37",
+   "seconds": 3.96,
+   "cut_in": "cut",
+   "scene": "ทัพแตก ไฟวาบ",
+   "subtitle": []
+  },
+  {
+   "shot": 25,
+   "start_frame": 2500,
+   "start": "1:23.33",
+   "seconds": 4.4,
+   "cut_in": "dissolve",
+   "scene": "พรานสวมเครื่องทรง แสงหลัง",
+   "subtitle": [],
+   "card": {
+    "title": "พญาสุลวะลือไชย",
+    "subtitle": "เจ้าเมืองลำปาง พ.ศ. ๒๒๗๕"
+   }
+  },
+  {
+   "shot": 26,
+   "start_frame": 2632,
+   "start": "1:27.73",
+   "seconds": 5.12,
+   "cut_in": "cut",
+   "scene": "ผังตระกูล ๗ จุด",
+   "subtitle": []
+  },
+  {
+   "shot": 27,
+   "start_frame": 2786,
+   "start": "1:32.87",
+   "seconds": 3.91,
+   "cut_in": "cut",
+   "scene": "ป้ายไฮไลต์ \"แม่ทัพพม่า\"",
+   "subtitle": []
+  },
+  {
+   "shot": 28,
+   "start_frame": 2903,
+   "start": "1:36.77",
+   "seconds": 5.25,
+   "cut_in": "cut",
+   "scene": "แผนที่ วงแดงลำพูน",
+   "subtitle": []
+  },
+  {
+   "shot": 29,
+   "start_frame": 3061,
+   "start": "1:42.03",
+   "seconds": 4.83,
+   "cut_in": "cut",
+   "scene": "ต้นดอกไม้เงิน-ทอง",
+   "subtitle": []
+  },
+  {
+   "shot": 30,
+   "start_frame": 3206,
+   "start": "1:46.87",
+   "seconds": 3.93,
+   "cut_in": "dissolve",
+   "scene": "ปัจจุบัน: คนถ่ายรูปรั้ว",
+   "subtitle": []
+  },
+  {
+   "shot": 31,
+   "start_frame": 3324,
+   "start": "1:50.80",
+   "seconds": 4.82,
+   "cut_in": "cut",
+   "scene": "ECU รู (วนกลับ)",
+   "subtitle": []
+  },
+  {
+   "shot": 32,
+   "start_frame": 3469,
+   "start": "1:55.63",
+   "seconds": 4.5,
+   "cut_in": "cut",
+   "scene": "ชื่อเรื่อง พระธาตุกลางคืน",
+   "subtitle": []
+  }
+ ]
+}
