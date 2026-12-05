@@ -6,7 +6,7 @@
 | ตอน | สถานะ | ไฟล์ |
 |---|---|---|
 | 2. หนานทิพย์ช้าง · "กระสุนนัดเดียวในวัด" (ลำปาง, 32 ช็อต, 2:00) | เสร็จ (ไม่มีซับ) · ภาพ Flow 0 เครดิต · ใช้เสียง/เพลงชุดเดิม | [`examples/thipchang/`](examples/thipchang/) · [บันทึกการผลิต](examples/thipchang/notes.md) |
-| 1. เจดีย์เชียงยัน · "เจดีย์ที่แม่ครัวสร้าง" (ลำพูน, 31 ช็อต, 2:05) | ดราฟต์เสร็จ (มีซับ/ไม่มีซับ) · รอเพลง Lyria เพื่อมิกซ์สุดท้าย | [`examples/chiang-yan/`](examples/chiang-yan/) · [บันทึกการผลิต](examples/chiang-yan/notes.md) |
+| 1. เจดีย์เชียงยัน · "เจดีย์ที่แม่ครัวสร้าง" (ลำพูน, 31 ช็อต, 2:05) | **เสร็จ** · `ChiangYan_final.mp4` (ไม่มีซับ, ดนตรีสังเคราะห์) · มีดราฟต์แบบมีซับด้วย | [`examples/chiang-yan/`](examples/chiang-yan/) · [บันทึกการผลิต](examples/chiang-yan/notes.md) |
 
 ซีรีส์ "ทำหนังสั้นตำนาน AI" — รีโปที่เกี่ยวข้อง:
 [ai-legend-short-film](https://github.com/BNKnattapong/ai-legend-short-film) (คู่มือหลัก/บท/เสียง) ·

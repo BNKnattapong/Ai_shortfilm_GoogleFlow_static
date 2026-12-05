@@ -9,7 +9,7 @@
 | ภาพ | Google Flow · Nano Banana 2.1 · 9:16 · x1 · คิดต่ำ | 31 ภาพ 768×1376, ไม่ต้องสร้างซ้ำ | 0 |
 | ดึงภาพ | Chrome + `tools/flow_save_to_folder.js` | `Movies/ai/ChiangYan/s01–s31.jpg` | — |
 | Render | `make_shots.py` → `render.py` ×4 | `ChiangYan_draft_VO.mp4`, `ChiangYan_draft_VO_nosub.mp4` | — |
-| เพลง | AI Studio Lyria 3 Pro (`music-lyria.txt`) | รอ | — |
+| เพลง | ดนตรีสังเคราะห์ `scripts/synth_music.py` + `music_sections.json` (Lyria โหลดไม่ได้ในวันทำ) | `ChiangYan_final.mp4` 2:05, −14 LUFS, ไม่มีซับ | 0 |
 
 ## ข้อมูลที่ตรวจแล้ว
 - วัดป่าสัก เชียงแสน: ยืนยัน — SAC ว่ารูปแบบใกล้เจดีย์ห้ายอดรุ่นแรกเช่นเชียงยัน, ONEP ว่าส่วนมณฑปถึงยอดรับอิทธิพลเชียงยัน
@@ -29,8 +29,9 @@
 - จังหวะช็อตจากช่วงเงียบ (0 เครดิต) · ภาพ Google Flow 31 ภาพ (0 เครดิต) → `Movies/ai/ChiangYan`
 - ดราฟต์ 1080×1920: `ChiangYan_draft_VO.mp4` (มีซับ), `ChiangYan_draft_VO_nosub.mp4` (ไม่มีซับ เหลือป้าย+ชื่อเรื่อง)
 
-**เหลือ**
-- เพลง Lyria 3 Pro จาก `music-lyria.txt` → มิกซ์สุดท้ายบนเวอร์ชันไม่มีซับ (`scripts/mix.py vo.mp3 music.mp3 ChiangYan_final.mp4`)
+**เสร็จ (5 ธ.ค.)**
+- `ChiangYan_final.mp4` — เสียงพากย์ + ดนตรีสังเคราะห์ล้านนา (0 เครดิต) บนเวอร์ชันไม่มีซับ, −14 LUFS
+- ถ้าได้เพลง Lyria ภายหลัง: `scripts/mix.py vo.mp3 lyria.mp3 ChiangYan_final_lyria.mp4`
 
 **เช็กก่อนโพสต์**
 - แม่ครัวโผล่หลายช็อตที่ไม่จำเป็น (คำบรรยายตัวละครอยู่ใน style block) — แก้ได้โดยสร้างใหม่เฉพาะช็อตใน Flow
