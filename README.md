@@ -5,6 +5,7 @@
 
 | ตอน | สถานะ | ไฟล์ |
 |---|---|---|
+| 3. กู่กุด · "เจดีย์ที่ยอดทองหายไป" (ลำพูน, 33 ช็อต, 2:10) | เสร็จ (ไม่มีซับ, เพลง 80%) · ภาพ Flow 0 เครดิต · เสียง Duang + ElevenLabs Music | [`examples/ku-kut/`](examples/ku-kut/) · [บันทึกการผลิต](examples/ku-kut/notes.md) |
 | 2. หนานทิพย์ช้าง · "กระสุนนัดเดียวในวัด" (ลำปาง, 32 ช็อต, 2:00) | เสร็จ (ไม่มีซับ) · ภาพ Flow 0 เครดิต · ใช้เสียง/เพลงชุดเดิม | [`examples/thipchang/`](examples/thipchang/) · [บันทึกการผลิต](examples/thipchang/notes.md) |
 | 1. เจดีย์เชียงยัน · "เจดีย์ที่แม่ครัวสร้าง" (ลำพูน, 31 ช็อต, 2:05) | **เสร็จ** · `ChiangYan_final.mp4` (ไม่มีซับ, ดนตรีสังเคราะห์) · มีดราฟต์แบบมีซับด้วย | [`examples/chiang-yan/`](examples/chiang-yan/) · [บันทึกการผลิต](examples/chiang-yan/notes.md) |
 
